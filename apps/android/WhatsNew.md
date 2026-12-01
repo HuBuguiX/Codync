@@ -10,6 +10,7 @@ else a generic "Bug fixes and improvements" line. Delete old sections.
 ## 2.56.2
 ### zh-Hant
 - Bot 開的 thread 預設不顯示狀態，收合的群組不再一直掛紅點；可在 Threads 篩選選單打開「顯示 bot 開的 thread 狀態」，整個帳號共用。
+- 聊天又能使用專案的 agent 設定（.mcp.json、CLAUDE.md 等），即時連結。
 - Thread 右上角：上下文圓環（點開看 tokens 與方案用量）、「再試一次」和含「重新命名」的「…」選單。
 - 工作因為 agent 用量接近上限而等待時，列上會寫出原因，例如「等待中：Claude Code 用量接近上限」，並提供「仍然開始」和前往設定的按鈕。
 - bot 設定的「同時幾個 thread」下方新增「接近用量上限時放慢」，預設關閉：打開後，agent 用量接近上限時一次只跑一個 thread，讓剩下的用量撐久一點。
@@ -26,6 +27,7 @@ else a generic "Bug fixes and improvements" line. Delete old sections.
 - Effort slider: a visible track and haptic ticks.
 - Artifacts no longer crash Android 12 and earlier.
 - Mac and Linux updates say bots and threads keep working.
+- Chats use the project's agent settings again (.mcp.json, CLAUDE.md…), linked live.
 
 ## 2.55.0
 ### zh-Hant
